@@ -133,17 +133,23 @@
 
       <article class="research-entry" id="pricing">
         <aside class="entry-meta">
-          <p class="entry-period">2026 – present</p>
-          <p class="entry-role">Independent research</p>
+          <p class="entry-period">07/2026 – present</p>
+          <p class="entry-role">Research assistant, MIT LIDS</p>
         </aside>
         <div class="entry-content">
-          <h2>Strategic Adaptation of LLM Pricing Agents in Dynamic Markets</h2>
-          <p>Two language-model sellers compete repeatedly in a simulated market, carrying private notes between rounds. A regulator can monitor prices, request a revision or impose a cap. The public release contains 15 stationary-market runs across these three oversight modes, with executed prices and selected agent text.</p>
-          <p>The dynamic experiment varies market size through two expansion-contraction cycles over 80 rounds, while holding static price benchmarks fixed. Agents see past prices, their own sales and profits, and their previous notes; the demand equation and future path are withheld. Five passive-monitoring runs are publicly available, with scripts that rebuild the figures without new model calls.</p>
-          <p>These records let us compare what agents write with the prices they execute. Matched stationary controls, memory interventions and deviation tests remain future work; the current runs do not establish what causes price persistence or whether it constitutes collusion.</p>
+          <h2>LLM Pricing Agents under Dynamic Demand: Collusion and Oversight</h2>
+          <p class="study-question">How do language-model sellers respond when demand changes, and how far can price vetoes bring prices toward competitive levels?</p>
+          <p>I built a two-seller simulation connecting language-model APIs with a logit-demand market, persistent agent memory, oversight rules and experiment logging. I use price paths and agents&rsquo; written reasoning to examine how their pricing strategies develop over repeated interactions.</p>
+          <h3 class="study-subtitle">A market with moving benchmarks</h3>
+          <p>The latest study evaluates GPT, Claude, Gemini and DeepSeek separately, with both sellers in each market using the same model. Each run lasts 200 rounds, with five runs per model and condition. After ten initial rounds, the product-quality parameter follows a sinusoidal path while market size stays fixed. Competitive Nash and joint-monopoly benchmarks are recomputed each round as demand changes. Agents observe past prices, their own sales and profits, and their previous reasoning, but are not given the demand function or cycle.</p>
+          <p>The five conditions vary demand amplitude, cycle length or oversight one setting at a time from a shared baseline. Passive monitoring records flags without changing prices. A static veto uses fixed thresholds, while a dynamic veto updates both its flagging threshold and replacement price with current demand.</p>
+          <h3 class="study-subtitle">Model differences and the limits of vetoes</h3>
+          <p>In these experiments, GPT and Gemini maintain prices above the competitive benchmark, while Claude and DeepSeek stay closer to it. In rounds 101–200, Gemini&rsquo;s supracompetitive index falls from 0.50 under passive monitoring to 0.28 with a static veto and 0.22 with a dynamic veto. The index is 0 at the competitive price and 1 at the joint-monopoly price. For GPT, vetoes mainly accelerate a decline already present without intervention and do not lower the late-window index below its passive-monitoring level.</p>
+          <p>The tested changes in demand amplitude and period have limited effects on price levels, and dynamic vetoes add little over static vetoes in this setting. Price paths and written reasoning are more consistent with independent price testing than coordinated pricing, but these observations do not establish a causal mechanism or prove collusion.</p>
+          <p>A related manuscript with Yuxin Xiao, <em>When Demand Moves: LLM Pricing Agents and Price Vetoes in Cyclical Markets</em>, has been submitted to AAAI-27 Workshops.</p>
           <div class="link-row">
-            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents">View code <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/docs/arm2-cycle.md">Demand-cycle experiment <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/README.md">Study overview <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/figures/price_trajectories.png">Price trajectories <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="text-link" href="projects.html#pricing">Software details <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </div>
