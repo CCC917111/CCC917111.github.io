@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications - Yike Chen</title>
-  <meta name="description" content="Publications by Yike Chen on strategic bidding and simulation in coupled electricity-carbon markets.">
-  <link rel="canonical" href="https://ccc917111.github.io/publications.html">
+  <meta name="description" content="Yike Chen's submitted manuscript on LLM pricing at MIT LIDS, published journal and conference papers, and public research software, with publication and release status listed separately.">
+  <link rel="canonical" href="https://yikechen.me/publications.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Publications - Yike Chen">
-  <meta property="og:description" content="Publications by Yike Chen on strategic bidding and simulation in coupled electricity-carbon markets.">
-  <meta property="og:url" content="https://ccc917111.github.io/publications.html">
+  <meta property="og:description" content="Yike Chen's submitted manuscript on LLM pricing at MIT LIDS, published journal and conference papers, and public research software, with publication and release status listed separately.">
+  <meta property="og:url" content="https://yikechen.me/publications.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=portfolio-20261029">
 </head>
@@ -32,11 +32,37 @@
     <section class="page-intro">
       <p class="eyebrow">Publications</p>
       <h1 class="serif">Publications</h1>
-      <p class="page-lede">Work on language-model agents, strategic bidding and simulation in coupled electricity-carbon markets.</p>
+      <p class="page-lede">Work on language-model agents in dynamic pricing and electricity-carbon markets. Submitted manuscripts, published papers and public research software are listed separately below.</p>
+    </section>
+
+    <nav class="section-nav" aria-label="Publication and software sections">
+      <a href="#submitted-title">Submitted manuscripts</a>
+      <a href="#journal-title">Journal articles</a>
+      <a href="#conference-title">Conference papers</a>
+      <a href="#software-title">Research software</a>
+    </nav>
+
+    <section class="publication-group" aria-labelledby="submitted-title">
+      <h2 class="group-title" id="submitted-title">Submitted manuscripts</h2>
+      <article class="publication" id="pricing">
+        <span class="publication-number">S1</span>
+        <div class="publication-content">
+          <h3>When Demand Moves: LLM Pricing Agents and Price Vetoes in Cyclical Markets</h3>
+          <p class="venue">Submitted to AAAI-27 Workshops · 2026</p>
+          <p class="authors">With Yuxin Xiao.</p>
+          <p class="publication-summary">At MIT LIDS, I built the simulation and logging workflow for a study of language-model pricing under cyclical demand. The study compares GPT, Claude, Gemini and DeepSeek in 200-round markets, with both sellers in each market using the same model and five runs per model and condition. It evaluates passive monitoring, static vetoes and dynamic vetoes against moving competitive and joint-monopoly benchmarks.</p>
+          <p class="publication-summary">The results show differences in pricing across models and limits to how far vetoes bring prices toward competitive levels. Price trajectories and agents&rsquo; written reasoning are more consistent with independent price testing than coordinated pricing.</p>
+          <p class="publication-note">The study overview describes the latest findings. Public code and run-level data cover earlier experiments; see the <a href="#pricing-code">software entry</a> for their scope.</p>
+          <div class="link-row">
+            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/README.md">Study overview</a>
+            <a class="text-link" href="research.html#pricing">Research context</a>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section class="publication-group" aria-labelledby="journal-title">
-      <h2 class="group-title" id="journal-title">Journal articles</h2>
+      <h2 class="group-title" id="journal-title">Published journal articles</h2>
       <article class="publication" id="llm-cecm">
         <span class="publication-number">01</span>
         <div class="publication-content">
@@ -54,7 +80,7 @@
     </section>
 
     <section class="publication-group" aria-labelledby="conference-title">
-      <h2 class="group-title" id="conference-title">Conference papers</h2>
+      <h2 class="group-title" id="conference-title">Published conference papers</h2>
       <article class="publication" id="bidding">
         <span class="publication-number">02</span>
         <div class="publication-content">
@@ -62,10 +88,28 @@
           <p class="venue">IEEE PES APPEEC 2026, Singapore</p>
           <p class="publication-summary">A zero-shot bidder that separates physical cost calculation from strategic markup, using rule-based verification and recent market feedback without parameter updates.</p>
           <p class="authors"><span class="self">Yike Chen</span>, Yuheng Cheng, Xiyuan Zhou, Junhua Zhao.</p>
-          <p class="publication-note">Presented in August 2026. Added to IEEE Xplore on 2 November 2026.</p>
+          <p class="publication-note">Published in the conference proceedings, pp. 248–253.</p>
           <div class="link-row">
             <a class="text-link" href="https://doi.org/10.1109/APPEEC67771.2026.11750156">Read paper <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="text-link" href="research.html#bidding">Research context <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="publication-group" aria-labelledby="software-title">
+      <h2 class="group-title" id="software-title">Public research software</h2>
+      <article class="publication" id="pricing-code">
+        <span class="publication-number">R1</span>
+        <div class="publication-content">
+          <h3>LLM Pricing Agents: Public Experiment Archive</h3>
+          <p class="venue">Public code and run-level data · Earlier experiments</p>
+          <p class="publication-summary">The repository contains the earlier stationary-market experiments and five 80-round demand-cycle runs under passive monitoring. These released runs predate the four-model, 200-round study summarized in the current README.</p>
+          <p class="publication-note">The <a href="#pricing">submitted manuscript</a> is listed above. Code accompanying the published <a href="#llm-cecm">LLM-CECM paper</a> is linked with that article.</p>
+          <div class="link-row">
+            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents">Project repository</a>
+            <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/results/README.md">Released data guide</a>
+            <a class="text-link" href="projects.html#pricing">Software details</a>
           </div>
         </div>
       </article>

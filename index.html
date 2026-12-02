@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yike Chen — Data Science &amp; Research</title>
-  <meta name="description" content="Yike Chen is a Data Science undergraduate at CUHK-Shenzhen, on exchange in Computer Science and Engineering at UC San Diego. Research and software for agent markets, voting systems and visual learning.">
-  <link rel="canonical" href="https://ccc917111.github.io/">
+  <meta name="description" content="Yike Chen is a Data Science undergraduate at CUHK-Shenzhen, an exchange student at UC San Diego and a research assistant at MIT LIDS studying language-model pricing agents in dynamic markets.">
+  <link rel="canonical" href="https://yikechen.me/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yike Chen — Data Science &amp; Research">
-  <meta property="og:description" content="First-author strategic bidding research, market simulation in Renewable Energy, and project-led work on voting systems, forest mapping and driving-scene review.">
-  <meta property="og:url" content="https://ccc917111.github.io/">
+  <meta property="og:description" content="MIT LIDS research on language-model pricing agents under changing demand, a manuscript submitted to AAAI-27 Workshops, and published work on strategic bidding and market simulation.">
+  <meta property="og:url" content="https://yikechen.me/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=portfolio-20261029">
 </head>
@@ -36,7 +36,7 @@
       </figure>
       <div class="cover-note">
         <p>I&rsquo;m a Data Science undergraduate at CUHK-Shenzhen, currently on exchange in the Department of Computer Science and Engineering at UC San Diego.</p>
-        <p>I study language-model agents in changing markets. In my first-author <a href="publications.html#bidding">IEEE PES APPEEC 2026 study</a>, we combine cost-based reasoning and market feedback to adapt bids without fine-tuning.</p>
+        <p>As a research assistant at <a href="research.html#pricing">MIT LIDS</a>, I study how language-model pricing agents respond to changing demand and regulatory oversight. I build simulations that connect agents&rsquo; memory and reasoning with their market behavior.</p>
         <a href="research.html">More about my research</a>
       </div>
     </section>
@@ -48,22 +48,23 @@
       </div>
       <div class="work-grid">
         <article class="work-item">
-          <p class="work-role">First author · IEEE PES APPEEC 2026</p>
+          <p class="work-role">Research assistant · MIT LIDS</p>
+          <h3><a href="research.html#pricing">LLM pricing<br> agents</a></h3>
+          <p>I built a two-seller simulator connecting model APIs, logit demand, persistent agent memory, oversight rules and experiment logging. The latest study compares GPT, Claude, Gemini and DeepSeek separately in 200-round markets, with five runs per model and condition and benchmarks that move with demand.</p>
+          <p class="work-finding">Price vetoes have different effects across models. For Gemini, they bring late-round prices closer to competitive levels; for GPT, they mainly speed up a decline already present without intervention.</p>
+          <div class="work-links"><a href="research.html#pricing">The study</a><a href="publications.html#pricing">Submitted manuscript</a></div>
+        </article>
+        <article class="work-item">
+          <p class="work-role">First author · Published at IEEE PES APPEEC 2026</p>
           <h3><a href="research.html#bidding">Strategic<br> bidding</a></h3>
           <p>A generation company has to account for electricity and carbon costs. We separate cost calculation from strategic markup, then use rule checks and recent market feedback to guide a language-model bidder.</p>
           <p class="work-finding">On the IEEE 14-bus system, it earned higher average profit than a fixed-markup baseline while clearing in every round, without fine-tuning.</p>
           <div class="work-links"><a href="research.html#bidding">The study</a><a href="publications.html#bidding">Publication</a></div>
         </article>
-        <article class="work-item">
-          <p class="work-role">Project lead · Original research with MCM Team 2627761</p>
-          <h3><a href="research.html#dwts">DWTS voting<br> analysis</a></h3>
-          <p>What can public scores and eliminations reveal when audience votes stay private? I lead a project combining Bayesian support models, voting-rule comparisons and historical elimination forecasts, building on our MCM team study.</p>
-          <p class="work-finding">Under a declared deterministic voting rule, many vote allocations can explain the same exit. Comparing alternative rules therefore requires explicit assumptions about the hidden votes.</p>
-          <div class="work-links"><a href="research.html#dwts">The study</a><a href="https://github.com/CCC917111/DWTS_voting_analysis">GitHub</a></div>
-        </article>
       </div>
-      <p class="research-note">In our <em>Renewable Energy</em> paper, <a href="publications.html#llm-cecm">LLM-CECM</a>, I built the simulation pipeline for an IEEE 118-bus market study. The <a href="projects.html#llm-cecm">public code companion</a> connects the paper to its implementation. My <a href="research.html#pricing">pricing-agent study</a> now includes public stationary-market and demand-cycle experiments.</p>
-      <p class="research-note">Beyond markets, I lead a <a href="research.html#forest">forest-type mapping project</a> combining seasonal satellite imagery, terrain and climate, with a completed three-seed comparison on ForTy. I also lead the current <a href="projects.html#long-tail">driving-scene review workflow</a>, linking sparse features, saved predictions and a browser explorer.</p>
+      <p class="research-note">The <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/README.md">pricing-study README</a> presents the latest 200-round findings. Its <a href="publications.html#pricing-code">public code and run-level data</a> cover earlier stationary-market and 80-round demand-cycle experiments.</p>
+      <p class="research-note">In our published <em>Renewable Energy</em> paper, <a href="publications.html#llm-cecm">LLM-CECM</a>, I built the simulation pipeline for an IEEE 118-bus market study. The <a href="projects.html#llm-cecm">public code companion</a> connects the paper to its implementation.</p>
+      <p class="research-note">Beyond markets, I lead <a href="research.html#dwts">DWTS voting analysis</a>, building on our MCM team study, and a <a href="research.html#forest">forest-type mapping project</a> combining seasonal satellite imagery, terrain and climate, with a completed three-seed comparison on ForTy. I also lead the current <a href="projects.html#long-tail">driving-scene review workflow</a>, linking sparse features, saved predictions and a browser explorer.</p>
     </section>
 
     <section class="education" aria-labelledby="education-title">
