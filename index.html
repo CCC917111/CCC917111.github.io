@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://yikechen.me/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yike Chen — Data Science &amp; Research">
-  <meta property="og:description" content="MIT LIDS research on language-model pricing agents under changing demand, a manuscript submitted to AAAI-27 Workshops, and published work on strategic bidding and market simulation.">
+  <meta property="og:description" content="MIT LIDS research on language-model pricing: 100 experiments with open data and reproducible analysis, an AAAI-27 workshop submission, and published work on strategic bidding and market simulation.">
   <meta property="og:url" content="https://yikechen.me/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=portfolio-20261029">
@@ -50,9 +50,9 @@
         <article class="work-item">
           <p class="work-role">Research assistant · MIT LIDS</p>
           <h3><a href="research.html#pricing">LLM pricing<br> agents</a></h3>
-          <p>I built a two-seller simulator connecting model APIs, logit demand, persistent agent memory, oversight rules and experiment logging. The latest study compares GPT, Claude, Gemini and DeepSeek separately in 200-round markets, with five runs per model and condition and benchmarks that move with demand.</p>
+          <p>I built a two-seller simulator connecting model APIs, logit demand, persistent agent memory, oversight rules and experiment logging. The study compares GPT, Claude, Gemini and DeepSeek across five conditions: 100 runs of 200 rounds, with two sellers using the same model in each market and benchmarks that move with demand.</p>
           <p class="work-finding">Price vetoes have different effects across models. For Gemini, they bring late-round prices closer to competitive levels; for GPT, they mainly speed up a decline already present without intervention.</p>
-          <div class="work-links"><a href="research.html#pricing">The study</a><a href="publications.html#pricing">Submitted manuscript</a></div>
+          <div class="work-links"><a href="research.html#pricing">The study</a><a href="publications.html#pricing">Submitted manuscript</a><a href="publications.html#pricing-code">Code &amp; data</a></div>
         </article>
         <article class="work-item">
           <p class="work-role">First author · Published at IEEE PES APPEEC 2026</p>
@@ -62,7 +62,7 @@
           <div class="work-links"><a href="research.html#bidding">The study</a><a href="publications.html#bidding">Publication</a></div>
         </article>
       </div>
-      <p class="research-note">The <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/README.md">pricing-study README</a> presents the latest 200-round findings. Its <a href="publications.html#pricing-code">public code and run-level data</a> cover earlier stationary-market and 80-round demand-cycle experiments.</p>
+      <p class="research-note"><strong>Open release · <time datetime="2026-12-02">December 2, 2026</time>.</strong> The <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/data/README.md">full 100-run dataset</a> is now public: 40,000 firm-round price records and 40,000 corresponding model-written reasoning records. <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/analysis/README.md">Analysis scripts</a> reproduce the metrics, tables, reasoning statistics and price-trajectory figure from the released data.</p>
       <p class="research-note">In our published <em>Renewable Energy</em> paper, <a href="publications.html#llm-cecm">LLM-CECM</a>, I built the simulation pipeline for an IEEE 118-bus market study. The <a href="projects.html#llm-cecm">public code companion</a> connects the paper to its implementation.</p>
       <p class="research-note">Beyond markets, I lead <a href="research.html#dwts">DWTS voting analysis</a>, building on our MCM team study, and a <a href="research.html#forest">forest-type mapping project</a> combining seasonal satellite imagery, terrain and climate, with a completed three-seed comparison on ForTy. I also lead the current <a href="projects.html#long-tail">driving-scene review workflow</a>, linking sparse features, saved predictions and a browser explorer.</p>
     </section>

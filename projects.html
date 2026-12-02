@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects - Yike Chen</title>
   <meta name="description" content="Projects by Yike Chen: multimodal forest mapping, pricing agents, voting analysis, driving-scene review and market simulation, plus selected coursework.">
-  <link rel="canonical" href="https://ccc917111.github.io/projects.html">
+  <link rel="canonical" href="https://yikechen.me/projects.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Projects - Yike Chen">
   <meta property="og:description" content="Projects by Yike Chen: multimodal forest mapping, pricing agents, voting analysis, driving-scene review and market simulation, plus selected coursework.">
-  <meta property="og:url" content="https://ccc917111.github.io/projects.html">
+  <meta property="og:url" content="https://yikechen.me/projects.html">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css?v=portfolio-20261029">
 </head>
@@ -67,13 +67,17 @@
 
       <article class="project-card" id="pricing">
         <div class="project-topline"><span class="project-number">02</span></div>
-        <p class="project-context">Research software · MIT LIDS</p>
+        <p class="project-context">Research software &amp; open data · MIT LIDS</p>
         <h2>LLM Pricing Agents in Dynamic Markets</h2>
         <p>I built the simulation and logging workflow for a market with two language-model sellers. It connects model APIs to logit demand, persistent agent memory and oversight rules, recording prices, profits and written reasoning across repeated interactions.</p>
-        <p>The latest study compares GPT, Claude, Gemini and DeepSeek in 200-round markets, with both sellers using the same model and five runs per model and condition. It varies demand amplitude, cycle length or oversight one setting at a time, comparing passive monitoring with static and dynamic price vetoes. Competitive and joint-monopoly benchmarks are recomputed as demand changes.</p>
-        <p>The README presents the updated study and findings. The public code and run-level data still document the earlier stationary-market and 80-round demand-cycle experiments.</p>
+        <p>The study compares GPT, Claude, Gemini and DeepSeek in 200-round markets, with both sellers using the same model and five runs per model and condition. Its five conditions vary demand amplitude, cycle length or oversight one setting at a time, comparing passive monitoring with static and dynamic price vetoes. Competitive and joint-monopoly benchmarks are recomputed as demand changes.</p>
+        <p>The <time datetime="2026-12-02">December 2, 2026</time> release includes all 100 experimental runs. A run index records the model and configuration for each experiment; 40,000 price records capture proposed and executed prices, flags, vetoes, sales and profits. A further 40,000 corresponding records contain the reasoning text each model wrote before choosing its price.</p>
+        <p>Python analysis scripts regenerate the price metrics, LaTeX tables, reasoning keyword statistics and trajectory figure from the released data without new model calls. A <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/scripts/run_experiment.py">unified experiment runner</a> supports all four models and five conditions, with offline checks. Running new live experiments requires model API credentials.</p>
+        <p>The related <a href="publications.html#pricing">manuscript</a> is submitted to AAAI-27 Workshops. Earlier stationary-market and 80-round experiments are preserved in the <a href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/archive/README.md">historical archive</a>.</p>
         <div class="link-row">
           <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents">Project repository <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/data/README.md">Released dataset</a>
+          <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/analysis/README.md">Reproduce the analysis</a>
           <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/README.md#experimental-conditions">Experimental design <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="text-link" href="https://github.com/CCC917111/strategic-adaptation-llm-pricing-agents/blob/main/figures/price_trajectories.png">Price trajectories <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a class="text-link" href="research.html#pricing">Research <svg class="icon-arrow" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
